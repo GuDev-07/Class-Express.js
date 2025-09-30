@@ -1,0 +1,22 @@
+{
+  "name": "node",
+  "version": "1.0.0",
+  "comment": "Este é um comentário sobre o nome do projeto",
+  "description": "curso de node.js",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "nodemon index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "__comment__": "Para instalar o nodemon, rodar o comando: npm install nodemon --save-dev, que tratará Módulos que só são usados em desenvolvimento",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.1"
+  }
+}

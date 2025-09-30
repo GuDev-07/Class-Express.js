@@ -1,4 +1,4 @@
-# 👨🏻‍💻 API´s REST with Postman
+# 👨🏻‍💻 Express.js com Postman
 Neste projeto, estou utilizando Node.js com o framework Express.js para criar uma API REST. Essa API é responsável por receber, processar e responder a requisições HTTP.
 
 Também fiz uso do software Postman, uma plataforma colaborativa que simplifica o desenvolvimento e teste de APIs (Interfaces de Programação de Aplicações Back-End)

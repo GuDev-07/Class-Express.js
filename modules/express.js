@@ -100,7 +100,3 @@ app.delete('/users/:id', async (req, res) => {
 const port = 8080;
 
 app.listen(port, () => { console.log(`Servidor rodando com express na porta ${port}!`); });
-
-
-//USER: admin
-//SENHA MONGODB: mongodb123

@@ -24,6 +24,6 @@ Também fiz uso do software Postman, uma plataforma colaborativa que simplifica 
 | **MongoDB Atlas**| Database NoSQL em nuvem                                                   |
 | **Mongoose**     | Biblioteca de modelagem e interação com o MongoDB                         |
 | **dotenv**       | Gerenciamento de variáveis de ambiente                                    |
-| **nodemon**      | Reinicia o servidor automaticamente durante o desenvolvimento             |
+| **nodemon**      | Reinicialização do servidor durante o desenvolvimento                     |
 | **Postman**      | Software para testar e simular requisições e respostas HTTP               |
 | **Git & GitHub** | Controle de versão e hospedagem do projeto                                |
